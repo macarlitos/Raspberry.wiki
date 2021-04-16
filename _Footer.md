@@ -1,0 +1,1 @@
+(temperatura>20^oC) allora si accende il led bianco altrimenti il led bianco rimane spento e va avanti con il seguente codice, infine stampa sul monitor seriale i gradi rilevati in gradi
